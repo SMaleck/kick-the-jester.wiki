@@ -30,7 +30,7 @@
 | Sack of Gold | No |
 | Floating Coin | Yes |
 
-### Obstacles
+### *Obstacles*
 | Name | Animated? |
 |:-----|:---------:|
 | Spikes | No |
@@ -45,7 +45,7 @@
 | Treeline | Parallax Layer 2 |
 | Far Trees (or similar) | Parallax Layer 3 |
 | Castle | Non-Repeating Layer |
-| Clounds | Decorations |
+| Clouds | Decorations |
 | Sky Gradient | Camera Background |
 
 # UI
