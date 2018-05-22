@@ -7,14 +7,14 @@
 | Kick | Yes |
 
 ## Jester
-| State| Animated? |
-|:-----|:---------:|
-| Idle | Yes |
-| Initial State after kick | No |
-| Impacted 1 | No |
-| Impacted 2 | No |
-| Impacted 3 | No |
-| Post Landing | Yes |
+| DONE | State | Animated? |
+|:----:|:------|:---------:|
+|     | Idle | Yes |
+|     | Initial State after kick | No |
+| x    | Impacted 1 | No |
+| x    | Impacted 2 | No |
+| x    | Impacted 3 | No |
+|     | Post Landing | Yes |
 
 ## Items (Boosts / Pickups / Obstacles )
 
@@ -31,10 +31,11 @@
 | Floating Coin | Yes |
 
 ### *Obstacles*
-| Name | Animated? |
-|:-----|:---------:|
-| Spikes | No |
-| Knight with Shield | No |
+| DONE | Name | Animated? |
+|:----:|:-----|:---------:|
+|   | Spikes | No |
+|   | Knight with Shield | No |
+| x | Rock | No |
 
 
 ## Non-Interactive World
