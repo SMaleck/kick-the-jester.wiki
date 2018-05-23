@@ -3,8 +3,8 @@
 ## Knight
 | DONE | State | Animated? |
 |:----:|:------|:---------:|
-| Idle | Yes |
-| Kick | Yes |
+|| Idle | Yes |
+|| Kick | Yes |
 
 ## Jester
 | DONE | State | Animated? |
