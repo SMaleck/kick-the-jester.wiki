@@ -41,7 +41,7 @@
 
 ## Non-Interactive World
 | DONE | Name | Purpose |
-|:-----|:---------:|
+|:----:|:-----|:-------:|
 || Ground | Parallax Layer 1 |
 || Treeline | Parallax Layer 2 |
 || Far Trees (or similar) | Parallax Layer 3 |
