@@ -10,7 +10,7 @@
 | DONE | State | Animated? |
 |:----:|:------|:---------:|
 |     | Idle | Yes |
-|     | Initial State after kick | No |
+| x    | Initial State after kick | No |
 | x    | Impacted 1 | No |
 | x    | Impacted 2 | No |
 | x    | Impacted 3 | No |
@@ -19,16 +19,17 @@
 ## Items (Boosts / Pickups / Obstacles )
 
 ### *Boosts*
-| Name | Animated? | Type |
-|:-----|:---------:|:--------------:|
-| Bird | Yes | Air |
-| Trampoline | No | Ground |
+| DONE | Name | Animated? | Type |
+|:----:|:-----|:---------:|:----:|
+|| Bird | Yes | Air |
+|| Bomb | Yes | Air |
+|| Trampoline | No | Ground |
 
 ### *Pickups*
-| Name | Animated? |
-|:-----|:---------:|
-| Sack of Gold | No |
-| Floating Coin | Yes |
+| DONE | Name | Animated? |
+|:----:|:-----|:---------:|
+|| Sack of Gold | No |
+|| Floating Coin | Yes |
 
 ### *Obstacles*
 | DONE | Name | Animated? |
@@ -39,17 +40,29 @@
 
 
 ## Non-Interactive World
-
-| Name | Purpose |
+| DONE | Name | Purpose |
 |:-----|:---------:|
-| Ground | Parallax Layer 1 |
-| Treeline | Parallax Layer 2 |
-| Far Trees (or similar) | Parallax Layer 3 |
-| Castle | Non-Repeating Layer |
-| Clouds | Decorations |
-| Sky Gradient | Camera Background |
+|| Ground | Parallax Layer 1 |
+|| Treeline | Parallax Layer 2 |
+|| Far Trees (or similar) | Parallax Layer 3 |
+|| Castle | Non-Repeating Layer |
+|| Clouds | Decorations |
+| x | Sky Gradient | Camera Background |
 
 # UI
 
 # Audio
+## Special Effects
+| DONE | Name |
+|:-----|:----:|
+|| Tomato Shoot |
+|| Jester Ground Impact |
+|| Bomb Explosion |
+|| Gold Pickup |
 
+## Music
+| DONE | Name |
+|:-----|:----:|
+|| Title Music |
+|| Game Music |
+|| Shop Music |
