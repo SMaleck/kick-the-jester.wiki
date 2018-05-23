@@ -1,8 +1,8 @@
 # Sprites & Animations
 
 ## Knight
-| State | Animated? |
-|:------|:---------:|
+| DONE | State | Animated? |
+|:----:|:------|:---------:|
 | Idle | Yes |
 | Kick | Yes |
 
